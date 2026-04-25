@@ -1,3 +1,5 @@
+// reducer.js
+
 import {
   INCREMENT,
   DECREMENT,
